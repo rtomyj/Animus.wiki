@@ -1,7 +1,7 @@
 # Structure
 
 
-*** d
+*** 
                 
 AppCompta  -->  Activity_A  -->  MainActivity  -->
 
